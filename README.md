@@ -7,6 +7,8 @@ player joins you in the open city on a second controller, with their own half of
   far apart.
 - **Player 2 can switch characters**: Spider-Man, **Iron Man**, **Wolverine**, **Black Cat**, **Luke Cage** and
   **Moon Knight**. The four heroes have their own combos, ranged moves, dodges and wall climbing.
+- **Player 2's Spider-Man is Miles Morales**, so you can tell the two players apart. His model comes from a
+  separate mod that you download yourself. See [Getting Miles Morales](#getting-miles-morales-for-player-2).
 - **Iron Man for either player**, with the controls from his own game: hover, flight, afterburner, repulsors,
   unibeam, missiles, grabs, takedowns, and 8 suits to switch between. His model and moves are converted from **your
   own copy** of *Iron Man* (2008, Xbox 360). See [Getting Iron Man](#getting-iron-man).
@@ -19,7 +21,7 @@ player joins you in the open city on a second controller, with their own half of
 
 ## Download
 
-Get **`WoS-Co-op-0.9.8-Setup.exe`** from the [Releases](../../releases) page.
+Get **`WoS-Co-op-0.9.9-Setup.exe`** from the [Releases](../../releases) page.
 
 The installer isn't code-signed, so Windows SmartScreen may say it "protected your PC". Click **More info**, then
 **Run anyway**.
@@ -32,19 +34,22 @@ The installer isn't code-signed, so Windows SmartScreen may say it "protected yo
 - **Windows 10 or 11.**
 - **Two controllers.** Player 2's controller must be an Xbox-type (XInput) controller. A PlayStation controller works
   through DS4Windows or Steam Input. Player 1 can use controller 1, or keyboard and mouse.
+- *(Optional, for Miles Morales)* the **"Beenox's Miles Morales"** mod's `.zip` from Nexus Mods.
 - *(Optional, for Iron Man)* your own **Iron Man (2008) for the Xbox 360** disc, as an `.iso` file or an extracted
   folder.
 
 ## Installing
 
 1. Close the game if it's running.
-2. Run **`WoS-Co-op-0.9.8-Setup.exe`**.
+2. Run **`WoS-Co-op-0.9.9-Setup.exe`**.
 3. **Game folder.** Setup usually finds the game by itself. If it doesn't, click **Browse...** and choose the folder
    with `Spider-Man Web of Shadows.exe` in it, usually
    `C:\Program Files (x86)\Activision\Spider-Man - Web of Shadows\image\pc`.
 4. **Iron Man (optional).** See [Getting Iron Man](#getting-iron-man). Leave the field empty to install without him.
-5. Click **Install**. Windows asks once for administrator rights, because the game folder is in Program Files.
-6. Start the game the way you always do.
+5. **Miles Morales (optional).** See [Getting Miles Morales](#getting-miles-morales-for-player-2). Leave the field
+   empty and player 2's Spider-Man looks like Spider-Man.
+6. Click **Install**. Windows asks once for administrator rights, because the game folder is in Program Files.
+7. Start the game the way you always do.
 
 What Setup changes:
 
@@ -53,11 +58,34 @@ What Setup changes:
 - **`Documents\WoS Co-op\`:**
   - `bin\` holds the mod, its settings (`wos_coop.ini`) and a copy of Setup for uninstalling.
   - `ironman\` holds Iron Man's files, if you gave Setup your disc.
+  - `models\miles.p2m` is player 2's Miles, if you gave Setup the Miles mod.
   - It also holds a read-me and the mod's log.
 - **Windows' list of installed apps:** a "WoS Co-op" entry.
 
 Installing a newer version later keeps your `wos_coop.ini`. The new defaults go next to it as
 `wos_coop_default.ini`.
+
+## Getting Miles Morales for player 2
+
+Miles' model is somebody else's mod, so **it isn't in this download**: you download it from its own page and Setup
+builds player 2's Miles from it.
+
+1. **Download the mod:** [Beenox's Miles Morales (Edge of Time and TASM2)](https://www.nexusmods.com/spidermanwebofshadows/mods/306)
+   on Nexus Mods, by FredBon21. On its **Files** tab, the main file is **BeenoxMilesMorales**, a `.zip` of about
+   15 MB. You need a free Nexus Mods account to download. The two optional suit styles on that tab (Black and
+   Purple, Into the Spider-Verse) work too.
+2. **You don't need to install it with a mod manager.** If you do, player 1 becomes Miles too. Setup only needs the
+   `.zip` as you downloaded it.
+3. **In Setup's Miles Morales field**, click **Browse...** and choose the `.zip`. You can also choose any file in the
+   folder you extracted it to. The line under the field should say *"Found the Miles mod's model (6 textures)"*.
+4. **Click Install.** Setup builds `Documents\WoS Co-op\models\miles.p2m` from the mod and your game's own files.
+   That's about 13 MB and takes under a second.
+
+Player 1 stays Spider-Man. Player 2 is Miles whenever he plays Spider-Man; the other characters look like
+themselves.
+
+Already installed WoS Co-op, or updating from 0.9.8? Run the new Setup, fill in the Miles field, and click
+**Install**. Your settings are kept, and Setup switches player 2 to Miles in them.
 
 ## Getting Iron Man
 
@@ -115,7 +143,7 @@ The other F-keys (F2, F6, F8 to F11) are experimental or developer tools. Leave 
 Characters whose files are missing are skipped. Iron Man is skipped if you haven't converted his files, or if
 player 1 is Iron Man already, because there's one Iron Man at a time.
 
-- **As Spider-Man:** the game's normal controller controls.
+- **As Spider-Man:** the game's normal controller controls. He's Miles Morales if Setup made Miles.
 - **As Iron Man:** the same controller buttons as player 1's Iron Man (below), on controller 2.
 - **As Wolverine, Black Cat, Luke Cage or Moon Knight:**
 
@@ -156,6 +184,7 @@ Open `Documents\WoS Co-op\bin\wos_coop.ini` with Notepad. Each setting is explai
 
 - `[split] Layout=1` puts the players side by side instead of top and bottom.
 - `[p2] Characters=` sets which characters player 2's Share button goes through, and in what order.
+- `[p2] Model=miles` makes player 2's Spider-Man Miles. Leave it empty (`Model=`) for the usual Spider-Man.
 - `[ironman] Suit=` sets the suit Iron Man starts in (`IronMan`, `IronMan_Extremis`, `IronMan_HulkBuster`, ...).
 
 ## If something goes wrong
@@ -168,6 +197,8 @@ The mod writes what it does to **`Documents\WoS Co-op\wos_coop_log.txt`**. The r
 - **Controller 2 doesn't work.** It has to be an XInput controller. For a PlayStation controller, use DS4Windows or
   Steam Input.
 - **Iron Man doesn't appear.** Run Setup again with your Iron Man disc in the Iron Man field.
+- **Player 2 looks like Spider-Man, not Miles.** Run Setup again with the Miles mod's `.zip` in the Miles Morales
+  field, and check that `[p2] Model=miles` is in your settings.
 - **The game stops for a moment.** If you use the Treyarch Mod Manager's WOSTK, its menu and phone pause the game
   while they're open.
 
@@ -177,18 +208,20 @@ Use **Windows Settings > Apps > Installed apps > WoS Co-op > Uninstall**, or run
 **Uninstall**.
 
 - The loader leaves the game folder. If another mod's `dinput8.dll` was there, it's put back.
-- Iron Man's files that Setup made are removed.
+- Iron Man's files and player 2's Miles that Setup made are removed.
 - Setup asks whether to keep your settings. Your logs stay.
 
 ## Not included
 
 - **Venom** made from *Ultimate Spider-Man*'s model needs files converted from that game, so it's off.
-- **Per-player suit models** need other suit mods' files, so they're off.
+- **Player 1's own suit** (`[p1] Model`) needs a suit mod's files, so it's off.
 - **Iron Man's HUD picture** isn't made by Setup. While you play Iron Man, the HUD keeps Spider-Man's picture.
 
 ## Disclaimer
 
 WoS Co-op is an unofficial fan project. It isn't affiliated with or endorsed by Activision, Marvel, Treyarch, Shaba
-Games or SEGA. It contains no files from *Spider-Man: Web of Shadows* or *Iron Man*. You need your own copies of the
-games. Thanks to the HavokLib project, whose notes on Havok's animation compression helped with reading Iron Man's
-animations.
+Games, Beenox or SEGA. It contains no files from *Spider-Man: Web of Shadows* or *Iron Man*, and none from the Miles
+Morales mod. You need your own copies of the games. Player 2's Miles is FredBon21's
+[Beenox's Miles Morales](https://www.nexusmods.com/spidermanwebofshadows/mods/306) mod, with the *Edge of Time* model
+ported by BatuTH. Thanks to the HavokLib project, whose notes on Havok's animation compression helped with reading
+Iron Man's animations.
