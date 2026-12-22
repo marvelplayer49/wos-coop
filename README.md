@@ -5,19 +5,24 @@ player joins you in the open city on a second controller, with their own half of
 
 - **Two players in the open city**, each with their own camera. Streets load around both players, even when they're
   far apart.
-- **Player 2 can switch characters**: Spider-Man, **Iron Man**, **Daredevil**, **Captain America**, **Wolverine**,
-  **Black Cat**, **Luke Cage** and **Moon Knight**. The last four have their own combos, ranged moves, dodges and
+- **Play as any two different characters at once**: Spider-Man, **Iron Man**, **Daredevil**, **Captain America**, **the
+  Thing**, **the Human Torch** and **the Hulk**, for either player.
+- **Player 2 also has Wolverine, Black Cat, Luke Cage and Moon Knight**, with their own combos, ranged moves, dodges and
   wall climbing.
-- **Player 1 has a character menu**: hold Back / Share to pick Spider-Man, Iron Man, Daredevil or Captain America.
+- **Player 1 has a character menu**: hold Back / Share and pick. Player 2 taps Back / Share for the next character.
+- **The city works for both players**: crimes start and finish around player 2 too, each half has its own minimap, and
+  player 2 gets back up after a knock-out.
 - **Player 2's Spider-Man is Miles Morales**, so you can tell the two players apart. His model comes from a
   separate mod that you download yourself. See [Getting Miles Morales](#getting-miles-morales-for-player-2).
 - **Iron Man for either player**, with the controls from his own game: hover, flight, afterburner, repulsors,
   unibeam, missiles, grabs, takedowns, and 8 suits to switch between. His model and moves are converted from **your
   own copy** of *Iron Man* (2008, Xbox 360). See [Getting Iron Man](#getting-iron-man).
-- **Daredevil and Captain America for either player**, with their own combos, dodges, blocks, air slams and four
-  powers each. Daredevil swings on his billy club's cable. Their models and moves are converted from **your own copy**
-  of *Marvel: Ultimate Alliance 2* (Xbox 360). See
-  [Getting Daredevil and Captain America](#getting-daredevil-and-captain-america).
+- **Daredevil, Captain America, the Thing and the Human Torch**, each with a combo, a dodge, a block and four powers.
+  Daredevil swings on his billy club's cable, the Thing leaps and throws cars, and the Human Torch flies. They're converted
+  from **your own copy** of *Marvel: Ultimate Alliance 2* (Xbox 360). See
+  [Getting the Ultimate Alliance 2 heroes](#getting-the-ultimate-alliance-2-heroes).
+- **The Hulk**, with the buttons, moves and rage powers of his 2008 game. He's converted from **your own copy** of *The
+  Incredible Hulk* (Xbox 360). See [Getting the Hulk](#getting-the-hulk).
 - One installer that puts everything in place and uninstalls cleanly.
 
 > **Beta.** This is a work in progress, tested mainly on one PC. Things may break. If they do, see
@@ -27,40 +32,43 @@ player joins you in the open city on a second controller, with their own half of
 
 ## Download
 
-Get **`WoS-Co-op-0.11.1-Setup.exe`** from the [Releases](../../releases) page.
+Get **`WoS-Co-op-0.16.0-Setup.exe`** from the [Releases](../../releases) page.
 
 The installer isn't code-signed, so Windows SmartScreen may say it "protected your PC". Click **More info**, then
 **Run anyway**.
 
 ## What you need
 
-- **Spider-Man: Web of Shadows for PC, version 1.0.** The 1.1 patch isn't supported. When the game starts, the mod
-  checks the game's exe and turns itself off if it doesn't recognize it. Setup tells you before installing if yours
-  looks different.
+- **Spider-Man: Web of Shadows for PC, version 1.0.** That's the version the mod is made for and tested on. On another
+  version, such as the 1.1 patch, the mod tries to adapt itself when the game starts. **That hasn't been tried on a real
+  copy of 1.1 yet**; if the mod can't adapt, it stays off and the game runs as usual. Setup tells you before installing
+  if your game looks different.
 - **Windows 10 or 11.**
 - **Two controllers.** Player 2's controller must be an Xbox-type (XInput) controller. A PlayStation controller works
   through DS4Windows or Steam Input. Player 1 can use controller 1, or keyboard and mouse.
 - *(Optional, for Miles Morales)* the **"Beenox's Miles Morales"** mod's `.zip` from Nexus Mods.
 - *(Optional, for Iron Man)* your own **Iron Man (2008) for the Xbox 360** disc, as an `.iso` file or an extracted
   folder.
-- *(Optional, for Daredevil and Captain America)* your own **Marvel: Ultimate Alliance 2 for the Xbox 360** disc, as an
-  `.iso` file or an extracted folder.
+- *(Optional, for Daredevil, Captain America, the Thing and the Human Torch)* your own **Marvel: Ultimate Alliance 2 for
+  the Xbox 360** disc, as an `.iso` file or an extracted folder.
+- *(Optional, for the Hulk)* your own **The Incredible Hulk (2008) for the Xbox 360** disc, as an `.iso` file or an
+  extracted folder.
 
 ## Installing
 
 1. Close the game if it's running.
-2. Run **`WoS-Co-op-0.11.1-Setup.exe`**.
+2. Run **`WoS-Co-op-0.16.0-Setup.exe`**.
 3. **Game folder.** Setup usually finds the game by itself. If it doesn't, click **Browse...** and choose the folder
    with `Spider-Man Web of Shadows.exe` in it, usually
    `C:\Program Files (x86)\Activision\Spider-Man - Web of Shadows\image\pc`.
 4. **Iron Man (optional).** See [Getting Iron Man](#getting-iron-man). Leave the field empty to install without him.
 5. **Miles Morales (optional).** See [Getting Miles Morales](#getting-miles-morales-for-player-2). Leave the field
    empty and player 2's Spider-Man looks like Spider-Man.
-6. **Daredevil and Captain America (optional).** See
-   [Getting Daredevil and Captain America](#getting-daredevil-and-captain-america). Leave the field empty to install
-   without them.
-7. Click **Install**. Windows asks once for administrator rights, because the game folder is in Program Files.
-8. Start the game the way you always do.
+6. **Daredevil, Captain America, the Thing and the Human Torch (optional).** See
+   [Getting the Ultimate Alliance 2 heroes](#getting-the-ultimate-alliance-2-heroes).
+7. **The Hulk (optional).** See [Getting the Hulk](#getting-the-hulk).
+8. Click **Install**. Windows asks once for administrator rights, because the game folder is in Program Files.
+9. Start the game the way you always do.
 
 What Setup changes:
 
@@ -70,7 +78,8 @@ What Setup changes:
   - `bin\` holds the mod, its settings (`wos_coop.ini`) and a copy of Setup for uninstalling.
   - `ironman\` holds Iron Man's files, if you gave Setup your disc.
   - `models\miles.p2m` is player 2's Miles, if you gave Setup the Miles mod.
-  - `daredevil\` holds Daredevil's and Captain America's files, if you gave Setup your disc.
+  - `daredevil\` holds the heroes' files (Daredevil, Captain America, the Thing, the Human Torch, the Hulk), if you gave
+    Setup your discs.
   - `hud\` holds pictures of them and Iron Man for the HUD and the character menu. Setup draws them from those files.
   - It also holds a read-me and the mod's log.
 - **Windows' list of installed apps:** a "WoS Co-op" entry.
@@ -121,21 +130,37 @@ won't ask for administrator rights again.
 His 8 suits are Mark III, Mark II, Mark I (the escape suit), Tin Can, Classic, Extremis, Silver Centurion and
 Hulkbuster. The Mark I suit can't hover or fly, as in his game.
 
-## Getting Daredevil and Captain America
+## Getting the Ultimate Alliance 2 heroes
 
-**This download contains nothing from Marvel: Ultimate Alliance 2.** Setup builds their files on your PC from your own
-copy of the game for the **Xbox 360**. Only the Xbox 360 version's files work.
+**This download contains nothing from Marvel: Ultimate Alliance 2.** Setup builds the files of Daredevil, Captain America,
+the Thing and the Human Torch on your PC from your own copy of the game for the **Xbox 360**. Only the Xbox 360 version's
+files work.
 
 1. **Get your disc's files onto your PC**, as a disc image (`.iso`) or extracted to a folder, the same way as for
-   Iron Man. Setup reads two files in `packages\generated`: `daredevil_0201.pak` and `captainamerica_0701.pak`.
-2. **In Setup's Daredevil and Captain America field**, click **Browse...** and choose either the `.iso`, or
-   `daredevil_0201.pak` inside the extracted folder. The line under the field should say *"Found Daredevil and Captain
-   America in their game's files"*.
-3. **Click Install.** Setup converts them into `Documents\WoS Co-op\daredevil`. That's about 16 MB and takes a few
+   Iron Man. Setup reads four files in `packages\generated`: `daredevil_0201.pak`, `captainamerica_0701.pak`,
+   `thing_0501.pak` and `humantorch_1301.pak`.
+2. **In Setup's field for them**, click **Browse...** and choose either the `.iso`, or `daredevil_0201.pak` inside the
+   extracted folder. The line under the field should say *"Found Daredevil, Captain America, the Thing and the Human Torch
+   in their game's files"*.
+3. **Click Install.** Setup converts them into `Documents\WoS Co-op\daredevil`. That's about 35 MB and takes a few
    seconds.
 
-Already installed the mod without them? Run Setup again, fill in only this field, and click **Install**. Your settings
-are kept, and Setup adds the two to player 2's characters.
+**Already have Daredevil and Captain America from an older version?** Give Setup the disc again to add the Thing and the
+Human Torch. If the `.iso` or folder is still where it was, Setup fills in the field by itself.
+
+## Getting the Hulk
+
+**This download contains nothing from The Incredible Hulk.** Setup builds his files on your PC from your own copy of *The
+Incredible Hulk* (2008) for the **Xbox 360**. Only the Xbox 360 version's files work.
+
+1. **Get your disc's files onto your PC**, as a disc image (`.iso`) or extracted to a folder, the same way as for
+   Iron Man.
+2. **In Setup's Hulk field**, click **Browse...** and choose either the `.iso`, or `index.ind` in the extracted folder's
+   `data\xenon`. The line under the field should say *"Found the Hulk in his game's files"*.
+3. **Click Install.** Setup converts him into `Documents\WoS Co-op\daredevil`. That's about 37 MB and takes a few seconds.
+
+Already installed the mod without some of these heroes? Run Setup again, fill in only their field, and click **Install**.
+Your settings are kept, and Setup adds the new heroes to both players' characters.
 
 ## Playing co-op
 
@@ -155,6 +180,9 @@ are kept, and Setup adds the two to player 2's characters.
 | **/** | Player 1 switches between Spider-Man and Iron Man |
 | **'** | Player 1 switches between Spider-Man and Daredevil |
 | **;** | Player 1 switches between Spider-Man and Captain America |
+| **[** | Player 1 switches between Spider-Man and the Thing |
+| **]** | Player 1 switches between Spider-Man and the Human Torch |
+| **\\** | Player 1 switches between Spider-Man and the Hulk |
 
 The other F-keys (F2, F6, F8 to F11) are experimental or developer tools. Leave them alone.
 
@@ -171,14 +199,17 @@ The other F-keys (F2, F6, F8 to F11) are experimental or developer tools. Leave 
 | Button | What it does |
 |---|---|
 | Right stick | Player 2's own camera |
-| **Back / Share**, tap | Next character: Spider-Man → Iron Man → Daredevil → Captain America → Wolverine → Black Cat → Luke Cage → Moon Knight → Spider-Man |
+| **Back / Share**, tap | Next character: Spider-Man → Iron Man → Daredevil → Captain America → the Thing → the Human Torch → the Hulk → Wolverine → Black Cat → Luke Cage → Moon Knight → Spider-Man |
 | **Back / Share**, hold 1 second | Player 2 comes to player 1 |
 
-Characters whose files are missing are skipped. So is one player 1 is using already: there's one Iron Man at a time,
-and one of Daredevil and Captain America (while one player is Daredevil, the other can't be Captain America).
+Characters whose files are missing are skipped. So is the one player 1 is using already: the two players can be any two
+different characters.
+
+If player 2 is knocked out, he gets back up by himself after a few seconds.
 
 - **As Spider-Man:** the game's normal controller controls. He's Miles Morales if Setup made Miles.
-- **As Iron Man, Daredevil or Captain America:** the same controller buttons as player 1 (below), on controller 2.
+- **As Iron Man, Daredevil, Captain America, the Thing, the Human Torch or the Hulk:** the same controller buttons as
+  player 1 (below), on controller 2.
 - **As Wolverine, Black Cat, Luke Cage or Moon Knight:**
 
 | Xbox | PlayStation | What it does |
@@ -238,6 +269,66 @@ club's cable. Captain America doesn't swing.
 | 3 | **Binding Bola**: ties up the enemy in front | **Shield Charge**: charges through the enemy in front |
 | 4 | **Fearless Dive**: leaps at an enemy; some hits miss him for a while after | **Heroism**: heals both players and makes his powers stronger for a while |
 
+### The Thing (either player)
+
+| Action | Xbox | PlayStation | Keyboard / mouse (player 1) |
+|---|---|---|---|
+| Punches (keep pressing) | **X** | **Square** | left mouse |
+| Uppercut, or lift the car in front | **Y** | **Triangle** | **E** |
+| With a car: throw it / put it down | **Y** or **X** / **B** | **Triangle** or **Square** / **Circle** | **E** or left mouse / **keypad 0** |
+| Leap (hold for a bigger one; again against a wall goes up it) | **A** | **Cross** | **Space** |
+| Slam, in the air | **X** | **Square** | left mouse |
+| Dodge | **B** | **Circle** | **keypad 0** |
+| Block | **LB** held | **L1** held | **keypad 5** |
+| **Jump n' Slam**: up and down on everyone near | **LB + X**, or D-pad left | **L1 + Square**, or D-pad left | **keypad 1** |
+| **Concussive Clap**: throws back and stuns everyone in front | **LB + Y**, or D-pad up | **L1 + Triangle**, or D-pad up | **keypad 2** |
+| **Dash n' Bash**: runs through everyone in his way | **LB + B**, or D-pad right | **L1 + Circle**, or D-pad right | **keypad 3** |
+| **Clobberin' Time**: hits harder and takes less for a while | **LB + A**, or D-pad down | **L1 + Cross**, or D-pad down | **keypad 4** |
+
+His rock skin takes part of every hit. He doesn't swing.
+
+### The Human Torch (either player)
+
+He flies instead of swinging. He flames on by himself when he flies or fights.
+
+| Action | Xbox | PlayStation | Keyboard / mouse (player 1) |
+|---|---|---|---|
+| Fly where the camera looks (let go to hover) | **RT** held | **R2** held | right mouse held |
+| Up / down, in flight | **A** / **LT** | **Cross** / **L2** | **Space** / **Ctrl** |
+| Dash in flight, dodge on the ground | **B** | **Circle** | **keypad 0** |
+| Combo; in flight a punch, or a slam on someone below | **X** | **Square** | left mouse |
+| Fireball | **Y** | **Triangle** | **E** |
+| Jump (again in the air to fly) | **A** | **Cross** | **Space** |
+| Block with a ring of fire, on the ground | **LB** held | **L1** held | **keypad 5** |
+| **Flame Thrower** (hold) | **LB + X**, or D-pad left | **L1 + Square**, or D-pad left | **keypad 1** |
+| **Radial Blaze** | **LB + Y**, or D-pad up | **L1 + Triangle**, or D-pad up | **keypad 2** |
+| **Fire Pillar** | **LB + B**, or D-pad right | **L1 + Circle**, or D-pad right | **keypad 3** |
+| **Fireball Barrage** | **LB + A**, or D-pad down | **L1 + Cross**, or D-pad down | **keypad 4** |
+
+### The Hulk (either player)
+
+These are the controls from his own game. The meter at the bottom of his half is his rage: fighting fills it, and the
+Rage powers use it up.
+
+| Action | Xbox | PlayStation | Keyboard / mouse (player 1) |
+|---|---|---|---|
+| Light blow (hold to charge) | **X** | **Square** | left mouse |
+| Heavy blow (hold to charge) | **Y** | **Triangle** | right mouse |
+| Clap | **X, Y** | **Square, Triangle** | left, right mouse |
+| Ground pound, then gamma punch | **X, X, Y**, then **Y** | **Square, Square, Triangle**, then **Triangle** | left, left, right mouse, then right |
+| In the air: flying punch / air drop | **X** / **Y** | **Square** / **Triangle** | left / right mouse |
+| Jump (hold for higher; farther on the run) | **A** | **Cross** | **Space** |
+| Grab somebody, a car or a wall; again throws it | **B** | **Circle** | **E** |
+| On a wall: climb / leap off / let go | left stick / **A** / **B** | left stick / **Cross** / **Circle** | movement keys / **Space** / **E** |
+| Tear the car he holds into gauntlets | **X + A** | **Square + Cross** | left mouse + **Space** |
+| Sprint | **RB** held | **R1** held | **Shift** held |
+| Block (with the stick: dash out of the way) | **RT** held | **R2** held | **Ctrl** held |
+| Lock on | **LT** held | **L2** held | **C** held |
+| Pick a Rage power | **D-pad**, or **LB** for the next | **D-pad**, or **L1** for the next | **keypad 1-4** |
+| Use the Rage power | **Y + B** held | **Triangle + Circle** held | **R** held |
+
+The Rage powers are **Thunderclap** (D-pad left), **Ground Slam** (up), **Rampage** (right) and **Healing Factor** (down).
+
 ## Settings
 
 Open `Documents\WoS Co-op\bin\wos_coop.ini` with Notepad. Each setting is explained above it. Some examples:
@@ -247,6 +338,8 @@ Open `Documents\WoS Co-op\bin\wos_coop.ini` with Notepad. Each setting is explai
 - `[p2] Model=miles` makes player 2's Spider-Man Miles. Leave it empty (`Model=`) for the usual Spider-Man.
 - `[p1] ShareMenu=0` turns player 1's character menu off.
 - `[daredevil] CapSwing=1` lets Captain America swing.
+- `[daredevil] HulkUpgrades=` sets how far the Hulk's upgrades are, from 0 (as his game starts) to 3 (everything bought).
+- `[crimes] Player2=0` keeps crimes around player 1 only, as in the original game.
 - `[ironman] Suit=` sets the suit Iron Man starts in (`IronMan`, `IronMan_Extremis`, `IronMan_HulkBuster`, ...).
 
 ## If something goes wrong
@@ -255,10 +348,11 @@ The mod writes what it does to **`Documents\WoS Co-op\wos_coop_log.txt`**. The r
 `wos_coop_log_prev.txt`. When you report a problem, attach that file and say what happened.
 
 - **F7 does nothing.** Make sure you're in the open city, not in a menu or a cutscene. Check that Setup said your
-  game is version 1.0. The log's first lines say whether the mod recognized your game.
+  game is version 1.0. The log's first lines say whether the mod recognized your game. On another version,
+  `wos_coop_port.txt` next to the log says what the mod found; attach it too.
 - **Controller 2 doesn't work.** It has to be an XInput controller. For a PlayStation controller, use DS4Windows or
   Steam Input.
-- **Iron Man, Daredevil or Captain America doesn't appear.** Run Setup again with that game's disc in their field.
+- **A character from another game doesn't appear.** Run Setup again with that game's disc in their field.
 - **Player 2 looks like Spider-Man, not Miles.** Run Setup again with the Miles mod's `.zip` in the Miles Morales
   field, and check that `[p2] Model=miles` is in your settings.
 - **The game stops for a moment.** If you use the Treyarch Mod Manager's WOSTK, its menu and phone pause the game
@@ -281,8 +375,9 @@ Use **Windows Settings > Apps > Installed apps > WoS Co-op > Uninstall**, or run
 ## Disclaimer
 
 WoS Co-op is an unofficial fan project. It isn't affiliated with or endorsed by Activision, Marvel, Treyarch, Shaba
-Games, Beenox, SEGA or Vicarious Visions. It contains no files from *Spider-Man: Web of Shadows*, *Iron Man* or
-*Marvel: Ultimate Alliance 2*, and none from the Miles Morales mod. You need your own copies of the games. Player 2's Miles is FredBon21's
+Games, Beenox, SEGA, Edge of Reality or Vicarious Visions. It contains no files from *Spider-Man: Web of Shadows*, *Iron
+Man*, *Marvel: Ultimate Alliance 2* or *The Incredible Hulk*, and none from the Miles Morales mod. You need your own copies
+of the games. Player 2's Miles is FredBon21's
 [Beenox's Miles Morales](https://www.nexusmods.com/spidermanwebofshadows/mods/306) mod, with the *Edge of Time* model
 ported by BatuTH. Thanks to the HavokLib project, whose notes on Havok's animation compression helped with reading
 the animations.
