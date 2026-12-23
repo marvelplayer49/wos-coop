@@ -23,6 +23,8 @@ player joins you in the open city on a second controller, with their own half of
   [Getting the Ultimate Alliance 2 heroes](#getting-the-ultimate-alliance-2-heroes).
 - **The Hulk**, with the buttons, moves and rage powers of his 2008 game. He's converted from **your own copy** of *The
   Incredible Hulk* (Xbox 360). See [Getting the Hulk](#getting-the-hulk).
+- **Fixes from the official 1.1 patch, for version 1.0**: protection against crashes around cutscenes, and switches for
+  special effects, shadows and particles on slow PCs.
 - One installer that puts everything in place and uninstalls cleanly.
 
 > **Beta.** This is a work in progress, tested mainly on one PC. Things may break. If they do, see
@@ -32,7 +34,7 @@ player joins you in the open city on a second controller, with their own half of
 
 ## Download
 
-Get **`WoS-Co-op-0.16.0-Setup.exe`** from the [Releases](../../releases) page.
+Get **`WoS-Co-op-0.17.0-Setup.exe`** from the [Releases](../../releases) page.
 
 The installer isn't code-signed, so Windows SmartScreen may say it "protected your PC". Click **More info**, then
 **Run anyway**.
@@ -42,7 +44,7 @@ The installer isn't code-signed, so Windows SmartScreen may say it "protected yo
 - **Spider-Man: Web of Shadows for PC, version 1.0.** That's the version the mod is made for and tested on. On another
   version, such as the 1.1 patch, the mod tries to adapt itself when the game starts. **That hasn't been tried on a real
   copy of 1.1 yet**; if the mod can't adapt, it stays off and the game runs as usual. Setup tells you before installing
-  if your game looks different.
+  if your game looks different. You don't need the 1.1 patch for its main fixes: the mod brings its own version of them.
 - **Windows 10 or 11.**
 - **Two controllers.** Player 2's controller must be an Xbox-type (XInput) controller. A PlayStation controller works
   through DS4Windows or Steam Input. Player 1 can use controller 1, or keyboard and mouse.
@@ -57,7 +59,7 @@ The installer isn't code-signed, so Windows SmartScreen may say it "protected yo
 ## Installing
 
 1. Close the game if it's running.
-2. Run **`WoS-Co-op-0.16.0-Setup.exe`**.
+2. Run **`WoS-Co-op-0.17.0-Setup.exe`**.
 3. **Game folder.** Setup usually finds the game by itself. If it doesn't, click **Browse...** and choose the folder
    with `Spider-Man Web of Shadows.exe` in it, usually
    `C:\Program Files (x86)\Activision\Spider-Man - Web of Shadows\image\pc`.
@@ -342,6 +344,15 @@ Open `Documents\WoS Co-op\bin\wos_coop.ini` with Notepad. Each setting is explai
 - `[crimes] Player2=0` keeps crimes around player 1 only, as in the original game.
 - `[ironman] Suit=` sets the suit Iron Man starts in (`IronMan`, `IronMan_Extremis`, `IronMan_HulkBuster`, ...).
 
+- `[video] SpecialEffects=0`, `Shadows=0` or `Particles=0` turns off the glow and blur, all shadows, or smoke, fire and
+  sparks, for slow PCs. You can change these while the game runs. Without special effects the picture is darker.
+- `[fixes] NoSkip=` lists cutscenes that can't be skipped. The scene at the end of "Hello Electro" is on it, because 1.1
+  has a fix for skipping that one. Leave it empty (`NoSkip=`) to be able to skip it.
+
+**Updated from an older version?** Your settings file is kept as it was, so it doesn't have the newest settings in it.
+Everything works without them. To change one, copy its section (such as `[video]` and the lines under it) from
+`wos_coop_default.ini` in the same folder to the end of your `wos_coop.ini`.
+
 ## If something goes wrong
 
 The mod writes what it does to **`Documents\WoS Co-op\wos_coop_log.txt`**. The run before is
@@ -350,6 +361,7 @@ The mod writes what it does to **`Documents\WoS Co-op\wos_coop_log.txt`**. The r
 - **F7 does nothing.** Make sure you're in the open city, not in a menu or a cutscene. Check that Setup said your
   game is version 1.0. The log's first lines say whether the mod recognized your game. On another version,
   `wos_coop_port.txt` next to the log says what the mod found; attach it too.
+- **The game crashes around a cutscene.** Please report it with the log and say which mission it was.
 - **Controller 2 doesn't work.** It has to be an XInput controller. For a PlayStation controller, use DS4Windows or
   Steam Input.
 - **A character from another game doesn't appear.** Run Setup again with that game's disc in their field.
