@@ -253,18 +253,18 @@ picked. Player 1's menu works without player 2 too.
 
 ### Costumes
 
-The mod remembers each player's costume for each character. Costumes marked with a \* come from the character's own game, so
-you only have them if Setup made that character's files.
+The mod remembers each player's costume for each character. The costumes of the characters marked with a \* are made from
+their own games' discs, together with the characters. The others need no disc.
 
 | Character | Costumes besides the usual one |
 |---|---|
 | Spider-Man | Stealth, Negative, Red and Gold, All Red, White and Black, and Miles Morales if Setup made him |
-| Iron Man | his 8 suits\* |
-| Daredevil, the Thing, the Human Torch | an alternate costume\* each |
-| Captain America | World War II\* |
-| The Hulk | Classic, Grey Hulk, Red Hulk, Joe Fixit, Maestro\* |
-| Deadpool | X-Force, Classic, Ultimate, X-Men, X-Men 2\* |
-| Wolverine (*X-Men Origins*) | Leather Jacket, Jungle, Bar Fight, Yellow and Blue, Brown, X-Force, Web of Shadows\* |
+| Iron Man\* | his 8 suits |
+| Daredevil, the Thing, the Human Torch\* | an alternate costume each |
+| Captain America\* | World War II |
+| The Hulk\* | Classic, Grey Hulk, Red Hulk, Joe Fixit, Maestro |
+| Deadpool\* | X-Force, Classic, Ultimate, X-Men, X-Men 2 |
+| Wolverine from *X-Men Origins*\* | Leather Jacket, Jungle, Bar Fight, Yellow and Blue, Brown, X-Force, Web of Shadows |
 | Web of Shadows' own Wolverine | Brown, X-Force, Red and Black |
 | Black Cat | White, Red, Blue, and her symbiote suit in black, red or white |
 | Luke Cage | Black, Red, White |
