@@ -5,35 +5,37 @@ player joins you in the open city on a second controller, with their own half of
 
 - **Two players in the open city**, each with their own camera. Streets load around both players, even when they're
   far apart.
-- **Play as any two different characters at once**: Spider-Man, **Iron Man**, **Daredevil**, **Captain America**, **the
-  Thing**, **the Human Torch**, **the Hulk**, **Deadpool** and **Wolverine**, for either player.
+- **Play as any two different characters at once**, 20 for either player: Spider-Man, **Venom**, **Iron Man**, **Daredevil**,
+  **Captain America**, **the Thing**, **the Human Torch**, **the Hulk**, **Deadpool**, **Wolverine**, **Moon Knight**, **Thor**,
+  **Storm**, **Gambit**, **Iron Fist**, **Ms. Marvel**, **the Green Goblin**, **Iceman**, **the Invisible Woman** and **Mr. Fantastic**.
+- **Boss fights** against the Green Goblin, Electro, Shocker and Bullseye, alone or together. See [Boss fights](#boss-fights).
+- **Rides:** Wolverine's and Captain America's motorcycles, Deadpool's moped, and Moon Knight's copter.
+- **Their own voices and sounds**, and new effects for their powers.
 - **Costumes for every character**, picked in the character menu. See [Costumes](#costumes).
 - **Player 2 also has Web of Shadows' own Wolverine, Black Cat, Luke Cage and Moon Knight**, with their own combos, ranged
   moves, dodges and wall climbing.
 - **Both players have a character menu**: hold Back / Share and pick. Player 2 can also tap Back / Share for the next
   character.
-- **The city works for both players**: crimes start and finish around player 2 too, each half has its own minimap, and
-  player 2 gets back up after a knock-out.
+- **The city works for both players**: crimes start and finish around player 2 too, each half has its own minimap, both can
+  lock on to enemies and carry civilians as any character, and player 2 gets back up after a knock-out.
 - **Player 2's Spider-Man is Miles Morales**, so you can tell the two players apart. His model comes from a
   separate mod that you download yourself. See [Getting Miles Morales](#getting-miles-morales-for-player-2).
-- **Iron Man for either player**, with the controls from his own game: hover, flight, afterburner, repulsors,
-  unibeam, missiles, grabs, takedowns, and 8 suits to switch between. His model and moves are converted from **your
-  own copy** of *Iron Man* (2008, Xbox 360). See [Getting Iron Man](#getting-iron-man).
-- **Daredevil, Captain America, the Thing and the Human Torch**, each with a combo, a dodge, a block and four powers.
-  Daredevil swings on his billy club's cable, the Thing leaps and throws cars, and the Human Torch flies. They're converted
-  from **your own copy** of *Marvel: Ultimate Alliance 2* (Xbox 360). See
-  [Getting the Ultimate Alliance 2 heroes](#getting-the-ultimate-alliance-2-heroes).
-- **The Hulk**, with the buttons, moves and rage powers of his 2008 game. He's converted from **your own copy** of *The
-  Incredible Hulk* (Xbox 360). See [Getting the Hulk](#getting-the-hulk).
-- **Deadpool**, with the buttons of his 2013 game: swords, sais and hammers, four kinds of guns, grenades and mines,
-  teleporting, and momentum attacks. He's converted from **your own copy** of *Deadpool* (Xbox 360). See
-  [Getting Deadpool](#getting-deadpool).
-- **Wolverine**, with the buttons of *X-Men Origins: Wolverine*: combos, grabs, the lunge, rage attacks and climbing with
-  his claws. Click a thumbstick and **his motorcycle** comes, with engine sound and wheelies. He's converted from **your own
-  copy** of that game (Xbox 360). See [Getting Wolverine](#getting-wolverine).
 - **Fixes from the official 1.1 patch, for version 1.0**: protection against crashes around cutscenes, and switches for
   special effects, shadows and particles on slow PCs.
 - One installer that puts everything in place and uninstalls cleanly.
+
+**The characters from other games are made on your PC, by Setup, from your own copies of those games.** Nothing of those games
+is in this download. All of them are optional:
+
+| Your game | What Setup makes from it |
+|---|---|
+| *Marvel: Ultimate Alliance 2* (Xbox 360) | Daredevil, Captain America, the Thing, the Human Torch, Thor, Storm, Gambit, Iron Fist, Ms. Marvel, the Green Goblin, Iceman, the Invisible Woman, Mr. Fantastic, and the four bosses |
+| *Iron Man* (Xbox 360) | Iron Man and his 8 suits |
+| *The Incredible Hulk* (Xbox 360) | The Hulk |
+| *Deadpool* (Xbox 360) | Deadpool |
+| *X-Men Origins: Wolverine* (Xbox 360) | Wolverine, his symbiote form, his motorcycle and Captain America's |
+| *Batman: Arkham Origins*, disc 1 (Xbox 360) | Moon Knight, who fights and glides like Batman |
+| *Ultimate Spider-Man* (PC) | Venom |
 
 > **Beta.** This is a work in progress, tested mainly on one PC. Things may break. If they do, see
 > [If something goes wrong](#if-something-goes-wrong).
@@ -42,47 +44,52 @@ player joins you in the open city on a second controller, with their own half of
 
 ## Download
 
-Get **`WoS-Co-op-0.21.0-Setup.exe`** from the [Releases](../../releases) page.
+Get **`WoS-Co-op-0.29.0-Setup.exe`** from the [Releases](../../releases) page.
 
 The installer isn't code-signed, so Windows SmartScreen may say it "protected your PC". Click **More info**, then
 **Run anyway**.
 
 ## What you need
 
-- **Spider-Man: Web of Shadows for PC, version 1.0.** That's the version the mod is made for and tested on. On another
-  version, such as the 1.1 patch, the mod tries to adapt itself when the game starts. **That hasn't been tried on a real
-  copy of 1.1 yet**; if the mod can't adapt, it stays off and the game runs as usual. Setup tells you before installing
-  if your game looks different. You don't need the 1.1 patch for its main fixes: the mod brings its own version of them.
-- **Windows 10 or 11.**
+- **Spider-Man: Web of Shadows for PC**, version 1.0 or 1.1. The mod is made for 1.0. **Version 1.1 is new in 0.29.0**: see
+  [Playing on version 1.1](#playing-on-version-11).
+- **Windows 10 or 11, 64-bit.**
 - **Two controllers.** Player 2's controller must be an Xbox-type (XInput) controller. A PlayStation controller works
   through DS4Windows or Steam Input. Player 1 can use controller 1, or keyboard and mouse.
 - *(Optional, for Miles Morales)* the **"Beenox's Miles Morales"** mod's `.zip` from Nexus Mods.
 - *(Optional, for Iron Man)* your own **Iron Man (2008) for the Xbox 360** disc, as an `.iso` file or an extracted
   folder.
-- *(Optional, for Daredevil, Captain America, the Thing and the Human Torch)* your own **Marvel: Ultimate Alliance 2 for
-  the Xbox 360** disc, as an `.iso` file or an extracted folder.
+- *(Optional, for thirteen heroes and the bosses)* your own **Marvel: Ultimate Alliance 2 for the Xbox 360** disc, as an
+  `.iso` file or an extracted folder.
 - *(Optional, for the Hulk)* your own **The Incredible Hulk (2008) for the Xbox 360** disc, as an `.iso` file or an
   extracted folder.
 - *(Optional, for Deadpool)* your own **Deadpool (2013) for the Xbox 360** disc, as an `.iso` file or an extracted folder.
-- *(Optional, for Wolverine and his motorcycle)* your own **X-Men Origins: Wolverine (2009) for the Xbox 360** disc, as an
+- *(Optional, for Wolverine and the motorcycles)* your own **X-Men Origins: Wolverine (2009) for the Xbox 360** disc, as an
   `.iso` file or an extracted folder.
+- *(Optional, for Moon Knight)* your own **Batman: Arkham Origins (2013) for the Xbox 360**, disc 1, as an `.iso` file or an
+  extracted folder.
+- *(Optional, for Venom)* your own **Ultimate Spider-Man (2005) for the PC**, installed.
 
 ## Installing
 
 1. Close the game if it's running.
-2. Run **`WoS-Co-op-0.21.0-Setup.exe`**.
+2. Run **`WoS-Co-op-0.29.0-Setup.exe`**.
 3. **Game folder.** Setup usually finds the game by itself. If it doesn't, click **Browse...** and choose the folder
    with `Spider-Man Web of Shadows.exe` in it, usually
    `C:\Program Files (x86)\Activision\Spider-Man - Web of Shadows\image\pc`.
 4. **The other characters (all optional).** Each has its own field, and you can leave any of them empty:
    - [Iron Man](#getting-iron-man)
-   - [Daredevil, Captain America, the Thing and the Human Torch](#getting-the-ultimate-alliance-2-heroes)
+   - [Thirteen heroes and the bosses](#getting-the-ultimate-alliance-2-heroes) from *Ultimate Alliance 2*
    - [The Hulk](#getting-the-hulk)
    - [Deadpool](#getting-deadpool)
    - [Wolverine and his motorcycle](#getting-wolverine)
+   - [Moon Knight](#getting-moon-knight)
+   - [Venom](#getting-venom)
    - [Miles Morales for player 2](#getting-miles-morales-for-player-2). Without him, player 2's Spider-Man looks like
      Spider-Man.
-5. Click **Install**. Windows asks once for administrator rights, because the game folder is in Program Files.
+5. Click **Install**. Windows asks once for administrator rights, because the game folder is in Program Files. Making the
+   characters takes a few minutes with every game (about 5 minutes on the PC it was tested on). Setup shows how far it is, and
+   **Stop** ends it early and keeps what's made.
 6. Start the game the way you always do.
 
 What Setup changes:
@@ -93,12 +100,16 @@ What Setup changes:
   - `bin\` holds the mod, its settings (`wos_coop.ini`) and a copy of Setup for uninstalling.
   - `ironman\` holds Iron Man's files, if you gave Setup your disc.
   - `models\miles.p2m` is player 2's Miles, if you gave Setup the Miles mod.
-  - `daredevil\` holds the files of all the other heroes and their costumes, if you gave Setup your discs. With every disc
-    that's about 360 MB.
-  - `hud\` holds pictures of them and Iron Man for the HUD and the character menu. Setup draws them from those files.
+  - `daredevil\` holds the files of all the other heroes and bosses, if you gave Setup your games. With every game that's
+    about 640 MB.
+  - `usm_venom\` holds Venom's files, and `sounds\` everybody's voices and sounds (about 200 MB with every game).
+  - `hud\` holds pictures of them for the HUD and the character menu.
   - `costumes.ini` remembers which costume each player picked. The mod makes it.
-  - It also holds a read-me and the mod's log.
+  - It also holds a read-me, the licences of the tools in Setup, and the mod's and Setup's logs.
 - **Windows' list of installed apps:** a "WoS Co-op" entry.
+
+While it makes the characters, Setup unpacks its tools (a small Python and NumPy among them) into a folder in `%TEMP%` and
+deletes that folder afterwards. With every game it needs about 2 GB of free space there. Nothing else gets installed.
 
 Installing a newer version later keeps your `wos_coop.ini`. The new defaults go next to it as
 `wos_coop_default.ini`. Setup only changes yours to switch on a character you just gave it the files for.
@@ -138,7 +149,7 @@ of *Iron Man* (2008) for the **Xbox 360**. Only the Xbox 360 version's files wor
 2. **In Setup's Iron Man field**, click **Browse...** and choose either the `.iso`, or `IronMan.pkg` inside the
    extracted folder. The line under the field should say *"Found Iron Man's game files (8 of his 8 suits)"*.
 3. **Click Install.** Setup converts his model, his 8 suits and his animations into `Documents\WoS Co-op\ironman`.
-   That's about 100 MB and takes a few seconds.
+   That's about 110 MB, with his voice and sounds.
 
 Already installed the mod without him? Run Setup again, fill in only the Iron Man field, and click **Install**. It
 won't ask for administrator rights again.
@@ -148,22 +159,17 @@ Hulkbuster. The Mark I suit can't hover or fly, as in his game.
 
 ## Getting the Ultimate Alliance 2 heroes
 
-**This download contains nothing from Marvel: Ultimate Alliance 2.** Setup builds the files of Daredevil, Captain America,
-the Thing and the Human Torch on your PC from your own copy of the game for the **Xbox 360**. Only the Xbox 360 version's
-files work.
+**This download contains nothing from Marvel: Ultimate Alliance 2.** Setup builds the files of its thirteen heroes and four
+bosses on your PC from your own copy of the game for the **Xbox 360**. Only the Xbox 360 version's files work.
 
 1. **Get your disc's files onto your PC**, as a disc image (`.iso`) or extracted to a folder, the same way as for
-   Iron Man. Setup reads eight files in `packages\generated`: `daredevil_0201.pak`, `captainamerica_0701.pak`,
-   `thing_0501.pak`, `humantorch_1301.pak`, and their other costumes in `daredevil_0202.pak`, `captainamerica_0702.pak`,
-   `thing_0502.pak` and `humantorch_1302.pak`.
+   Iron Man. Setup reads the characters' packages in `packages\generated` and the sounds.
 2. **In Setup's field for them**, click **Browse...** and choose either the `.iso`, or `daredevil_0201.pak` inside the
-   extracted folder. The line under the field should say *"Found Daredevil, Captain America, the Thing and the Human Torch
-   in their game's files"*.
-3. **Click Install.** Setup converts them, with their other costumes, into `Documents\WoS Co-op\daredevil`. That's about
-   75 MB and takes a few seconds.
+   extracted folder. The line under the field should say *"Found the files for the Ultimate Alliance 2 heroes"*.
+3. **Click Install.** Setup makes them, with their other costumes and sounds. That's about 405 MB.
 
-**Already have them from an older version?** Give Setup the disc again to add their other costumes, and anybody who's still
-missing. If the `.iso` or folder is still where it was, Setup fills in the field by itself. The same goes for the Hulk.
+**Already have some of them from an older version?** Give Setup the disc again to add the others, the bosses, and everybody's
+sounds. If the `.iso` or folder is still where it was, Setup fills in the field by itself. The same goes for the other games.
 
 ## Getting the Hulk
 
@@ -173,9 +179,8 @@ Incredible Hulk* (2008) for the **Xbox 360**. Only the Xbox 360 version's files 
 1. **Get your disc's files onto your PC**, as a disc image (`.iso`) or extracted to a folder, the same way as for
    Iron Man.
 2. **In Setup's Hulk field**, click **Browse...** and choose either the `.iso`, or `index.ind` in the extracted folder's
-   `data\xenon`. The line under the field should say *"Found the Hulk in his game's files"*.
-3. **Click Install.** Setup converts him and his five other costumes into `Documents\WoS Co-op\daredevil`. That's about
-   60 MB and takes a few seconds.
+   `data\xenon`. The line under the field should say *"Found the files for the Hulk"*.
+3. **Click Install.** Setup makes him, his five other costumes and his sounds. That's about 100 MB.
 
 ## Getting Deadpool
 
@@ -185,9 +190,8 @@ Incredible Hulk* (2008) for the **Xbox 360**. Only the Xbox 360 version's files 
 1. **Get your disc's files onto your PC**, as a disc image (`.iso`) or extracted to a folder, the same way as for
    Iron Man.
 2. **In Setup's Deadpool field**, click **Browse...** and choose either the `.iso`, or `all_shared.xxx` in the extracted
-   folder's `TransGame\CookedXenon`. The line under the field should say *"Found Deadpool in his game's files"*.
-3. **Click Install.** Setup converts him, his weapons and his five other costumes into `Documents\WoS Co-op\daredevil`.
-   That's about 110 MB and takes a few seconds.
+   folder's `TransGame\CookedXenon`. The line under the field should say *"Found the files for Deadpool"*.
+3. **Click Install.** Setup makes him, his weapons, his moped, his five other costumes and his sounds. That's about 145 MB.
 
 ## Getting Wolverine
 
@@ -200,10 +204,39 @@ disc.
 1. **Get your disc's files onto your PC**, as a disc image (`.iso`) or extracted to a folder, the same way as for
    Iron Man.
 2. **In Setup's Wolverine field**, click **Browse...** and choose either the `.iso`, or `WGame.xxx` in the extracted folder's
-   `WGame\CookedXenon`. The line under the field should say *"Found Wolverine in his game's files"*.
-3. **Click Install.** Setup converts him, his motorcycle and his other costumes into `Documents\WoS Co-op\daredevil`. That's
-   about 125 MB and takes a few seconds. One of the costumes is Web of Shadows' own Wolverine, made from your copy of Web of
-   Shadows.
+   `WGame\CookedXenon`. The line under the field should say *"Found the files for Wolverine"*.
+3. **Click Install.** Setup makes him, his motorcycle, his other costumes and his sounds. That's about 170 MB. If Captain
+   America is there too, he gets a blue motorcycle.
+
+Two of his costumes come from your copy of Web of Shadows: its own Wolverine, and the **symbiote**, with that Wolverine's own
+animations and moves. The symbiote's animations are read with the game's own code, and Setup only knows that code in version
+1.0's exe. With another one it leaves the symbiote out and says so.
+
+## Getting Moon Knight
+
+He has Web of Shadows' own Moon Knight's body, and Batman's fighting, gliding and gadgets. (The Moon Knight that only player 2
+can be is the game's own computer-controlled one and needs no disc.)
+
+**This download contains nothing from Batman: Arkham Origins.** Setup takes his moves from your own copy of the game (2013) for
+the **Xbox 360**, disc 1. Only the Xbox 360 version's files work.
+
+1. **Get disc 1's files onto your PC**, as a disc image (`.iso`) or extracted to a folder, the same way as for Iron Man.
+2. **In Setup's Moon Knight field**, click **Browse...** and choose either the `.iso`, or `Playable_Batman_SF.xxx` in the
+   extracted folder. The line under the field should say *"Found the files for Moon Knight"*.
+3. **Click Install.** That's about 40 MB.
+
+## Getting Venom
+
+**This download contains nothing from Ultimate Spider-Man.** Setup makes Venom, his moves and his Ultimate costume from your
+own installed copy of *Ultimate Spider-Man* (2005) for the **PC**.
+
+1. **Install Ultimate Spider-Man** if it isn't installed. Setup finds it by itself in most cases.
+2. If the Venom field is empty, click **Browse...** and choose `USM.exe` in that game's folder. The line under the field should
+   say *"Found the files for Venom"*.
+3. **Click Install.** That's about 35 MB. His voice comes from *Ultimate Alliance 2*, so he's silent without that disc.
+
+Venom's animations are read with the game's own code in `USM.exe`. If yours isn't the version Setup knows, it leaves Venom
+out and says so.
 
 ## Adding characters later
 
@@ -233,6 +266,8 @@ Your settings are kept, and Setup adds the new heroes to both players' character
 | **\\** | Player 1 switches between Spider-Man and the Hulk |
 | **=** | Player 1 switches between Spider-Man and Deadpool |
 | **-** | Player 1 switches between Spider-Man and Wolverine |
+| **,** | Player 1 switches between Spider-Man and Moon Knight |
+| **.** | Player 1 switches between Spider-Man and Venom |
 
 The other F-keys (F2, F6, F8 to F11) are experimental or developer tools. Leave them alone.
 
@@ -248,8 +283,8 @@ Hold **Back / Share** on your controller for about half a second. The menu opens
 | **B / Circle** or **Back / Share** | Close the menu |
 | **Y / Triangle**, player 2 | Bring player 2 to player 1 |
 
-The menu shows Spider-Man and the characters Setup made the files for. A character the other player is using can't be
-picked. Player 1's menu works without player 2 too.
+Characters whose files aren't there are dark, with the game that Setup needs for them. A character the other player is using
+can't be picked. The bosses are at the right end. Player 1's menu works without player 2 too.
 
 ### Costumes
 
@@ -259,16 +294,31 @@ their own games' discs, together with the characters. The others need no disc.
 | Character | Costumes besides the usual one |
 |---|---|
 | Spider-Man | Stealth, Negative, Red and Gold, All Red, White and Black, and Miles Morales if Setup made him |
+| Venom\* | Ultimate, Blue, Red, White |
 | Iron Man\* | his 8 suits |
-| Daredevil, the Thing, the Human Torch\* | an alternate costume each |
-| Captain America\* | World War II |
+| All the *Ultimate Alliance 2* heroes\* | an alternate costume each (Captain America's is World War II) |
 | The Hulk\* | Classic, Grey Hulk, Red Hulk, Joe Fixit, Maestro |
 | Deadpool\* | X-Force, Classic, Ultimate, X-Men, X-Men 2 |
-| Wolverine from *X-Men Origins*\* | Leather Jacket, Jungle, Bar Fight, Yellow and Blue, Brown, X-Force, Web of Shadows |
+| Wolverine from *X-Men Origins*\* | Leather Jacket, Jungle, Bar Fight, Yellow and Blue, Brown, X-Force, Web of Shadows, Symbiote |
+| Moon Knight with Batman's moves\* | Midnight |
 | Web of Shadows' own Wolverine | Brown, X-Force, Red and Black |
 | Black Cat | White, Red, Blue, and her symbiote suit in black, red or white |
 | Luke Cage | Black, Red, White |
-| Moon Knight | Dark, Black and Gold, Crimson Cape |
+| Web of Shadows' own Moon Knight | Dark, Black and Gold, Crimson Cape |
+
+### Every character
+
+| Action | Xbox | PlayStation |
+|---|---|---|
+| Lock on to an enemy / let go | tap **LT** | tap **L2** |
+| Next enemy, while locked on | flick the right stick | flick the right stick |
+| Pick up a hurt civilian / put them down | **B**, right in front of them | **Circle**, right in front of them |
+
+### Boss fights
+
+Hold **Back / Share** and go to the right end of the menu: **Fight Green Goblin, Electro, Shocker** or **Bullseye**. Pick one
+and he comes; pick him again and he leaves. Both players fight him together, and he has more health then. A red ring on the
+ground means something is about to land there. `[boss]` in the settings changes their health and damage.
 
 ### Player 1
 
@@ -281,7 +331,7 @@ their own games' discs, together with the characters. The others need no disc.
 | Button | What it does |
 |---|---|
 | Right stick | Player 2's own camera |
-| **Back / Share**, tap | Next character: Spider-Man → Iron Man → Daredevil → Captain America → the Thing → the Human Torch → the Hulk → Deadpool → Wolverine (*X-Men Origins*) → Web of Shadows' own Wolverine → Black Cat → Luke Cage → Moon Knight → Spider-Man |
+| **Back / Share**, tap | The next character, in the order of `[p2] Characters` in the settings |
 | **Back / Share**, hold | Player 2's own character menu. **Y / Triangle** in it brings player 2 to player 1. |
 
 Characters whose files are missing are skipped. So is the one player 1 is using already: the two players can be any two
@@ -290,9 +340,8 @@ different characters.
 If player 2 is knocked out, he gets back up by himself after a few seconds.
 
 - **As Spider-Man:** the game's normal controller controls. He's Miles Morales if Setup made Miles.
-- **As Iron Man, Daredevil, Captain America, the Thing, the Human Torch, the Hulk, Deadpool or Wolverine from *X-Men
-  Origins*:** the same controller buttons as player 1 (below), on controller 2.
-- **As Web of Shadows' own Wolverine, Black Cat, Luke Cage or Moon Knight:**
+- **As a character from another game:** the same controller buttons as player 1 (below), on controller 2.
+- **As Web of Shadows' own Wolverine, Black Cat, Luke Cage or Moon Knight (MOON KNIGHT (WOS) in the menu):**
 
 | Xbox | PlayStation | What it does |
 |---|---|---|
@@ -302,6 +351,24 @@ If player 2 is knocked out, he gets back up by himself after a few seconds.
 | **Y** | **Triangle** | Ranged move |
 | **B** | **Circle** | Dodge (where the stick points) |
 | **LB** | **L1** | Climb walls (Wolverine and Black Cat) |
+
+### Venom (either player, one at a time)
+
+These are the controls from *Ultimate Spider-Man*. His health drains slowly, down to a quarter; feeding fills it back up.
+
+| Action | Xbox | PlayStation | Keyboard (player 1) |
+|---|---|---|---|
+| Claws / tentacles | **X** / **Y** | **Square** / **Triangle** | **Q** / **E** |
+| Charged tentacles; held longer, a slam all around | **Y** held | **Triangle** held | **E** held |
+| Whirlwind | **X + Y** | **Square + Triangle** | **Q + E** |
+| Jump (hold for higher) | **A** | **Cross** | **Space** |
+| Leap across the city (hold for farther) | **RT** | **R2** | **Shift** |
+| Tentacle zip, where the camera looks | **LT + RT** | **L2 + R2** | **Shift + Ctrl** |
+| Grab somebody, then throw them / snap | **B**, then **B** / **X** | **Circle**, then **Circle** / **Square** | **R**, then **R** / **Q** |
+| With nobody near: lift the car in front and throw it | **B** | **Circle** | **R** |
+| Feed on somebody (the longer, the more health) | **LT** held | **L2** held | **Ctrl** held |
+| Climb | walk or jump into a wall | walk or jump into a wall | walk or jump into a wall |
+| Taunt | **D-pad up** | **D-pad up** | **G** |
 
 ### Iron Man (either player)
 
@@ -342,7 +409,8 @@ Player 1 can also use the keyboard keys. Player 2 uses controller 2.
 | Power 4 | **LB + A**, or D-pad down | **L1 + Cross**, or D-pad down | **keypad 4** |
 
 Moving, jumping and climbing walls are Spider-Man's own. Daredevil also swings with Spider-Man's buttons, on his billy
-club's cable. Captain America doesn't swing.
+club's cable. Captain America doesn't swing: click a thumbstick (**V** on the keyboard) and his **blue motorcycle** comes, if you
+have Wolverine's disc. It rides like [Wolverine's](#wolverine-from-x-men-origins-either-player).
 
 | Power | Daredevil | Captain America |
 |---|---|---|
@@ -387,6 +455,52 @@ He flies instead of swinging. He flames on by himself when he flies or fights.
 | **Fire Pillar** | **LB + B**, or D-pad right | **L1 + Circle**, or D-pad right | **keypad 3** |
 | **Fireball Barrage** | **LB + A**, or D-pad down | **L1 + Cross**, or D-pad down | **keypad 4** |
 
+### Thor, Storm, Gambit, Iron Fist, Ms. Marvel, the Green Goblin, Iceman, the Invisible Woman and Mr. Fantastic (either player)
+
+| Action | Xbox | PlayStation | Keyboard / mouse (player 1) |
+|---|---|---|---|
+| Combo (keep pressing) | **X** | **Square** | left mouse |
+| Slam, in the air | **X** | **Square** | left mouse |
+| Their shot: lightning, a card, a photon blast, a pumpkin bomb, an ice shard, a force bolt. Iron Fist and Mr. Fantastic: an uppercut | **Y** | **Triangle** | **E** |
+| Jump; again in the air to fly, or a flip | **A** | **Cross** | **Space** |
+| Fly where the camera looks (Thor, Storm, Ms. Marvel, the Green Goblin, the Invisible Woman); Iceman surfs on his ice slide | **RT** held | **R2** held | right mouse held |
+| Up / down, in flight | **A** / **LT** | **Cross** / **L2** | **Space** / **Ctrl** |
+| Dodge; in flight, a dash | **B** | **Circle** | **keypad 0** |
+| Block | **LB** held | **L1** held | **keypad 5** |
+| Their four powers | **LB + X, Y, B, A**, or the D-pad | **L1 + Square, Triangle, Circle, Cross**, or the D-pad | **keypad 1-4** |
+
+| | LB + X | LB + Y | LB + B | LB + A |
+|---|---|---|---|---|
+| Thor | Mjolnir Strike | Mighty Swipe | Thunder Smash | Lightning Rod |
+| Storm | Funnel Cloud | Gale Force | Lightning Strike | Hail Storm |
+| Gambit | Radial Staff | Explosive Hand | Card Barrage | 52 Card Pickup |
+| Iron Fist | Radial Palm | Dragon Fist | Eagle's Dive | Healing Hand |
+| Ms. Marvel | Warp Punch | Cosmic Slam | Radiant Beam | Photon Orbs |
+| The Green Goblin | Gas Attack | Napalm Strike | Pumpkin Bombs | Homing Swarm |
+| Iceman | Frost Barrage | Freeze Beam | Ice Pillar | Spiked Punch |
+| The Invisible Woman | Kinetic Sphere | Crushing Force | Binding Field | Invisible Mine |
+| Mr. Fantastic | Extending Strike | Windmill Spin | Elastic Smash | Dashing Wheel |
+
+### Moon Knight with Batman's moves (either player)
+
+His combo grows with every hit in a row and shows above his portrait.
+
+| Action | Xbox | PlayStation | Keyboard / mouse (player 1) |
+|---|---|---|---|
+| Strike whoever the stick points at (keep pressing) | **X** | **Square** | left mouse |
+| Counter, when a crescent lights up over somebody. Also a quiet takedown from behind, and a finisher on somebody lying down | **Y** | **Triangle** | **E** |
+| Cape in their faces, then **X** to beat one down | **B** | **Circle** | **Q** |
+| Jump; in a fight, out of the way | **A** | **Cross** | **Space** |
+| Throw a crescent dart / pull somebody in | **LB** / **LB + X** | **L1** / **L1 + Square** | **Shift** / **Shift** + left mouse |
+| With a combo of 5: takedown / darts at everybody / shake the ground | **LB + Y / B / A** | **L1 + Triangle / Circle / Cross** | **Shift + E / Q / Space** |
+| Grapple to a ledge (hold **A**: straight into a glide) | **RB** | **R1** | **C** |
+| Glide, with his cape as a crescent moon | **RT**, or **A** held in the air | **R2**, or **Cross** held in the air | right mouse, or **Space** held in the air |
+| While gliding: dive / kick / let go | **RT** / **X** / **B** | **R2** / **Square** / **Circle** | right mouse / left mouse / **Q** |
+| **Moon copter** | click a thumbstick | click a thumbstick | **V** |
+
+In the copter the left stick flies, **RT** is fast, **A** goes up, **LT** goes down (and gets out at the ground), **X** fires, and
+**Y** jumps out. He can counter the bosses too, and send what they throw back at them.
+
 ### The Hulk (either player)
 
 These are the controls from his own game. The meter at the bottom of his half is his rage: fighting fills it, and the
@@ -428,6 +542,7 @@ grenades. Blows fill his momentum. He heals by himself.
 | Grenade / mine | **RB** / **RB** held | **R1** / **R1** held | **G** / **G** held |
 | Swords, sais, hammers | **D-pad up / down** | **D-pad up / down** | **keypad 8 / 2** |
 | Pistols, SMGs, shotguns, pulse rifles | **D-pad left / right** | **D-pad left / right** | **keypad 4 / 6** |
+| **Moped** (**RB** drops a mine from it) | click a thumbstick | click a thumbstick | **V** |
 | Momentum attacks (50 momentum each) | **LB + X, Y, B, A** or **RT** | **L1 + Square, Triangle, Circle, Cross** or **R2** | **Shift** + the same |
 
 ### Wolverine from *X-Men Origins* (either player)
@@ -448,9 +563,10 @@ fill it. He heals by himself.
 | Claw spin, claw drill, berserker, claw cyclone (they use rage) | **RT + X, Y, B, A** | **R2 + Square, Triangle, Circle, Cross** | **R** + the same |
 | Climb: walk or jump into a wall; leap on; let go | left stick; **A**; stick away and **A** | left stick; **Cross**; stick away and **Cross** | movement keys; **Space** |
 | Senses / claws in and out | **D-pad up / down** | **D-pad up / down** | **keypad 8 / 2** |
-| **Motorcycle** | click either thumbstick | click either thumbstick | **V** |
+| **Motorcycle** | click the right thumbstick | click the right thumbstick | **V** |
+| **Symbiote** on / off: he fights with claws, whips and spikes | click the left thumbstick | click the left thumbstick | **F** |
 
-**On the motorcycle** (it reaches 103 mph):
+**On the motorcycle** (it reaches 103 mph; Captain America's and Deadpool's rides work the same):
 
 | Action | Xbox | PlayStation |
 |---|---|---|
@@ -460,9 +576,9 @@ fill it. He heals by himself.
 | Hop | **A** | **Cross** |
 | Claws out to the side | **X** | **Square** |
 | Leap off it at somebody | **Y** | **Triangle** |
-| Get off; near it, get back on | click a thumbstick | click a thumbstick |
+| Get off; near it, get back on | click the right thumbstick | click the right thumbstick |
 
-If the motorcycle is far away, click a thumbstick and it comes to him.
+If the motorcycle is far away, click the right thumbstick and it comes to him.
 
 ## Settings
 
@@ -477,6 +593,10 @@ Open `Documents\WoS Co-op\bin\wos_coop.ini` with Notepad. Each setting is explai
 - `[daredevil] LoganBikeSpeed=` is the motorcycle's top speed in metres a second (46 is 103 mph), and `LoganBikeSound=` how
   loud its engine is, from 0 to 100.
 - `[daredevil] DeadpoolDamage=`, `DeadpoolGuns=` and `LoganDamage=` set how hard they hit (1 is normal).
+- `[sounds] VoiceVolume=` and `EffectVolume=` set how loud the characters are (100 is normal), and `HeroSounds=0` brings
+  Spider-Man's own voice and sounds back.
+- `[boss] Health=` and `Damage=` make the bosses harder or easier, and `InMenu=0` takes them out of the menu.
+- `[video] HeroEffects=50` halves the effects of the characters' powers, for slow PCs.
 - `[crimes] Player2=0` keeps crimes around player 1 only, as in the original game.
 - `[ironman] Suit=` sets the suit Iron Man starts in (`IronMan`, `IronMan_Extremis`, `IronMan_HulkBuster`, ...).
 - `[video] HeroShadows=0` turns off the shadows of the characters this mod adds.
@@ -489,19 +609,38 @@ Open `Documents\WoS Co-op\bin\wos_coop.ini` with Notepad. Each setting is explai
 Everything works without them. To change one, copy its section (such as `[video]` and the lines under it) from
 `wos_coop_default.ini` in the same folder to the end of your `wos_coop.ini`.
 
+## Playing on version 1.1
+
+Earlier versions of this mod stayed switched off on version 1.1. A player sent the report that showed why: the 1.1 exe leaves out
+names that the mod looked for, and without them it gave up. From 0.29.0 the mod finds its places without those names, and more
+of it works on other versions of the game than before.
+
+**It still hasn't been run on a real copy of 1.1**: there was none to test with. It was tested on version 1.0 with those names
+hidden from it, and split-screen, the character menu and the models worked that way. If you have 1.1, please try it and
+[open an issue](../../issues) with these two files from `Documents\WoS Co-op`, whether it works or not:
+`wos_coop_log.txt` and `wos_coop_port.txt`.
+
+- You don't need to change or replace your game's exe.
+- If the mod can't find what it needs, it stays off and the game runs as usual.
+- Symbiote Wolverine can only be made with version 1.0's exe.
+
+You don't need the 1.1 patch for its main fixes: on 1.0 the mod brings its own version of them.
+
 ## If something goes wrong
 
 The mod writes what it does to **`Documents\WoS Co-op\wos_coop_log.txt`**. The run before is
 `wos_coop_log_prev.txt`. When you report a problem, attach that file and say what happened.
 
-- **F7 does nothing.** Make sure you're in the open city, not in a menu or a cutscene. Check that Setup said your
-  game is version 1.0. The log's first lines say whether the mod recognized your game. On another version,
+- **F7 does nothing.** Make sure you're in the open city, not in a menu or a cutscene. The log's first lines say whether the mod recognized your game. On another version,
   `wos_coop_port.txt` next to the log says what the mod found; attach it too.
 - **The game crashes around a cutscene.** Please report it with the log and say which mission it was.
 - **Controller 2 doesn't work.** It has to be an XInput controller. For a PlayStation controller, use DS4Windows or
   Steam Input.
-- **A character from another game doesn't appear, or has no other costumes.** Run Setup again with that game's disc in their
-  field.
+- **A character is dark in the menu, silent, or has no other costumes.** Run Setup again with that game in their field. The last
+  lines in Setup's window say what couldn't be made and why, and `Documents\WoS Co-op\setup_log.txt` has the details.
+- **Setup says this Windows has no decoder for the sounds.** The "N" editions of Windows come without it. Add the *Media Feature
+  Pack* in Windows Settings under optional features, then run Setup again.
+- **Setup stops while it makes the characters.** An antivirus program may be blocking its tools. Setup says so in its window.
 - **The game pauses for a moment when somebody switches character.** The new character is being loaded. It's a fraction of a
   second.
 - **Player 2 looks like Spider-Man, not Miles.** Run Setup again with the Miles mod's `.zip` in the Miles Morales
@@ -520,16 +659,16 @@ Use **Windows Settings > Apps > Installed apps > WoS Co-op > Uninstall**, or run
 
 ## Not included
 
-- **Venom** made from *Ultimate Spider-Man*'s model needs files converted from that game, so it's off.
 - **Player 1's own suit** (`[p1] Model`) needs a suit mod's files, so it's off.
 
 ## Disclaimer
 
 WoS Co-op is an unofficial fan project. It isn't affiliated with or endorsed by Activision, Marvel, Treyarch, Shaba
-Games, Beenox, SEGA, Edge of Reality, Vicarious Visions, High Moon Studios or Raven Software. It contains no files from
-*Spider-Man: Web of Shadows*, *Iron Man*, *Marvel: Ultimate Alliance 2*, *The Incredible Hulk*, *Deadpool* or *X-Men Origins:
-Wolverine*, and none from the Miles Morales mod. You need your own copies of the games. Player 2's Miles is FredBon21's
+Games, Beenox, SEGA, Edge of Reality, Vicarious Visions, High Moon Studios, Raven Software, Warner Bros., DC or WB Games Montreal. It contains no files from
+*Spider-Man: Web of Shadows*, *Iron Man*, *Marvel: Ultimate Alliance 2*, *The Incredible Hulk*, *Deadpool*, *X-Men Origins:
+Wolverine*, *Batman: Arkham Origins* or *Ultimate Spider-Man*, and none from the Miles Morales mod. You need your own copies of the games. Player 2's Miles is FredBon21's
 [Beenox's Miles Morales](https://www.nexusmods.com/spidermanwebofshadows/mods/306) mod, with the *Edge of Time* model
 ported by BatuTH. Thanks to the HavokLib project, whose notes on Havok's animation compression helped with reading
 the animations, and to Konstantin Nosov's [UE Viewer](https://github.com/gildor2/UEViewer) (MIT license), whose source code
-showed how Deadpool's and Wolverine's files are laid out.
+showed how Deadpool's, Wolverine's and Batman's files are laid out. Setup contains [Python](https://www.python.org) and
+[NumPy](https://numpy.org); their licences are put next to the read-me.
