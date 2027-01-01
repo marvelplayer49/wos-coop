@@ -50,7 +50,7 @@ is in this download. All of them are optional:
 | *Batman: Arkham Origins*, disc 1 (Xbox 360) | Moon Knight, who fights and glides like Batman, Deathstroke, Black Mask and his gang, and War Machine's grabs |
 | *Ultimate Spider-Man* (PC) | Venom, and how Miles Morales moves |
 | *Spider-Man 3* (Xbox 360) | Spider-Man 3's Spider-Man, with his black suit, and New Goblin |
-| *Deadpool*, *X-Men Origins: Wolverine* and *Spider-Man 3* together, and [Atahan3D's Venompool model](#getting-symbiote-deadpool) | Symbiote Deadpool |
+| *Deadpool*, *X-Men Origins: Wolverine* and *Spider-Man 3* together | [Symbiote Deadpool](#getting-symbiote-deadpool) |
 
 > **Beta.** This is a work in progress, tested mainly on one PC. Things may break. If they do, see
 > [If something goes wrong](#if-something-goes-wrong).
@@ -59,7 +59,7 @@ is in this download. All of them are optional:
 
 ## Download
 
-Get **`WoS-Co-op-0.43.0.zip`** from the [Releases](../../releases) page.
+Get **`WoS-Co-op-0.43.1.zip`** from the [Releases](../../releases) page.
 
 The installer isn't code-signed, so Windows SmartScreen may say it "protected your PC". Click **More info**, then
 **Run anyway**.
@@ -86,8 +86,7 @@ The installer isn't code-signed, so Windows SmartScreen may say it "protected yo
 - *(Optional, for Venom, and for Miles as a character of his own)* your own **Ultimate Spider-Man (2005) for the PC**, installed.
 - *(Optional, for Spider-Man 3's Spider-Man and New Goblin)* your own **Spider-Man 3 (2007) for the Xbox 360** disc, as an
   `.iso` file or an extracted folder.
-- *(Optional, for Symbiote Deadpool)* **Atahan3D's Venompool model** as a `.glb` file from Sketchfab, and the discs of *Deadpool*, *X-Men
-  Origins: Wolverine* and *Spider-Man 3*.
+- *(Optional, for Symbiote Deadpool)* the three discs of *Deadpool*, *X-Men Origins: Wolverine* and *Spider-Man 3*. His model comes with Setup.
 
 ## Installing
 
@@ -107,7 +106,7 @@ The installer isn't code-signed, so Windows SmartScreen may say it "protected yo
    - [Venom](#getting-venom)
    - [Spider-Man 3's Spider-Man and New Goblin](#getting-spider-man-3s-spider-man-and-new-goblin)
    - [Miles Morales](#getting-miles-morales)
-   - [Symbiote Deadpool](#getting-symbiote-deadpool)
+   - [Symbiote Deadpool](#getting-symbiote-deadpool) has no field: Setup makes him by itself when it has his three discs.
 5. Click **Install**. Windows asks once for administrator rights, because the game folder is in Program Files. Making the
    characters takes a few minutes with every game (about 5 minutes on the PC it was tested on). Setup shows how far it is, and
    **Stop** ends it early and keeps what's made.
@@ -283,18 +282,20 @@ for the **Xbox 360**. Only the Xbox 360 version's files work.
 
 ## Getting Symbiote Deadpool
 
-Deadpool with the symbiote on him, nearly as big as the Hulk. His body is somebody else's work, so **it isn't in this download**:
+Deadpool with the symbiote on him, nearly as big as the Hulk. **There's nothing extra to download for him.** His body comes with Setup, and
+Setup makes him by itself (about 60 MB) once it has these three discs:
 
-1. **Download the model:** ["VENOMPOOL // The Symbiote Mercenary"](https://sketchfab.com/3d-models/venompool-the-symbiote-mercenary-329d83c7f3354d77a2ddc6f1838b0dcd)
-   by [Atahan3D](https://sketchfab.com/Atahan3D) on Sketchfab (licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Click
-   **Download 3D Model** and take the **GLB** format. You need a free Sketchfab account.
-2. **In Setup's Symbiote Deadpool field**, click **Browse...** and choose the `.glb`. The line under the field says whether it's the right model,
-   and which discs are missing.
-3. He also needs your discs of **Deadpool** (his guns and voice), **X-Men Origins: Wolverine** (how he fights) and **Spider-Man 3** (how he swings),
-   in their fields.
-4. **Click Install.** Setup makes the model lighter for the game, gives it bones, and builds his swords and moves. That's about 60 MB.
+- **Deadpool**: his guns
+- **X-Men Origins: Wolverine**: how he fights
+- **Spider-Man 3**: how he swings
+
+Fill in their fields, and Setup's window says whether one is still missing. His voice is Deadpool's, made deeper, so he's
+silent without the *Ultimate Alliance 2* disc, as Deadpool is. Already have all three from an older version? Then just click **Install**.
 
 He's the Deadpool costume **Symbiote** in the character menu. See [his controls](#symbiote-deadpool-either-player).
+
+His body is the model ["VENOMPOOL // The Symbiote Mercenary"](https://sketchfab.com/3d-models/venompool-the-symbiote-mercenary-329d83c7f3354d77a2ddc6f1838b0dcd) by [Atahan3D](https://sketchfab.com/Atahan3D), included with the
+maker's permission and under its licence, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Adding characters later
 
@@ -709,7 +710,7 @@ grenades. Blows fill his momentum. He heals by himself.
 
 ### Symbiote Deadpool (either player)
 
-He needs [a model and three discs](#getting-symbiote-deadpool). Everything that isn't here is as Deadpool.
+He needs [three discs](#getting-symbiote-deadpool). Everything that isn't here is as Deadpool.
 
 | Action | Xbox | PlayStation | Keyboard / mouse (player 1) |
 |---|---|---|---|
@@ -899,7 +900,7 @@ The mod writes what it does to **`Documents\WoS Co-op\wos_coop_log.txt`**. The r
 - **Your antivirus says the download is a trojan** (`Wacatac.B!ml`, `Sabsik.FL.A!ml`). Names that end in `!ml` are guesses by Windows
   Defender's machine learning, and here it's a false alarm. The likely reasons: the Setup isn't code-signed, few people have it yet, and it puts a
   `.dll` beside a game, which some bad programs do too. Since 0.34.0 all of Setup's tools lie open in the folder `tools` instead of packed inside it.
-  On the PC it's made on, Defender lets 0.34.0 and 0.43.0 through, but one player's Defender still removed 0.34.0. **Please leave your antivirus
+  On the PC it's made on, Defender lets 0.34.0 and 0.43.1 through, but one player's Defender still removed 0.34.0. **Please leave your antivirus
   on.** Compare the SHA-256 on the release page with your download's (`Get-FileHash` in PowerShell) to see that it's the original, and add
   the name your antivirus shows to [this issue](../../issues/6).
 - **The screen gets darker when it splits.** That was so up to 0.34.0. Since 0.35.0 each half has its own brightness; `[video] SplitBrightness=`
@@ -931,11 +932,11 @@ Use **Windows Settings > Apps > Installed apps > WoS Co-op > Uninstall**, or run
 WoS Co-op is an unofficial fan project. It isn't affiliated with or endorsed by Activision, Marvel, Treyarch, Shaba
 Games, Beenox, SEGA, Edge of Reality, Vicarious Visions, High Moon Studios, Raven Software, Warner Bros., DC or WB Games Montreal. It contains no files from
 *Spider-Man: Web of Shadows*, *Iron Man*, *Marvel: Ultimate Alliance 2*, *The Incredible Hulk*, *Deadpool*, *X-Men Origins:
-Wolverine*, *Batman: Arkham Origins*, *Ultimate Spider-Man* or *Spider-Man 3*, and none from the Miles Morales mod or the Venompool model. You need your own copies of the games. Miles' model is FredBon21's
+Wolverine*, *Batman: Arkham Origins*, *Ultimate Spider-Man* or *Spider-Man 3*, and none from the Miles Morales mod. You need your own copies of the games. Miles' model is FredBon21's
 [Beenox's Miles Morales](https://www.nexusmods.com/spidermanwebofshadows/mods/306) mod, with the *Edge of Time* model
 ported by BatuTH. Symbiote Deadpool's body is ["VENOMPOOL // The Symbiote Mercenary"](https://sketchfab.com/3d-models/venompool-the-symbiote-mercenary-329d83c7f3354d77a2ddc6f1838b0dcd)
-by [Atahan3D](https://sketchfab.com/Atahan3D), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); Setup changes it on your PC (fewer
-triangles, bones, and his swords). Thanks to the HavokLib project, whose notes on Havok's animation compression helped with reading
+by [Atahan3D](https://sketchfab.com/Atahan3D), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); it was
+changed for this mod (fewer triangles, smaller pictures, bones, swords and a moving mouth). Thanks to the HavokLib project, whose notes on Havok's animation compression helped with reading
 the animations, and to Konstantin Nosov's [UE Viewer](https://github.com/gildor2/UEViewer) (MIT license), whose source code
 showed how Deadpool's, Wolverine's and Batman's files are laid out. Setup comes with [Python](https://www.python.org) and
 [NumPy](https://numpy.org); their licences are in `tools` and next to the read-me.
